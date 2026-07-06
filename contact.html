@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+   <link rel="stylesheet" href="contactstyle.css">
+</head>
+<body>
+    <div class="topbox">
+        <div class="topmenu">
+            <div class="logo">
+                <a href="home.html">NeXusG</a>
+            </div>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="items.html">Items</a></li>
+                <li><a href="shopping.html">Shopping</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    
+    <div class="form">
+        <form name="contactForm" onsubmit="return validateForm()">
+            <label for="name">Name:</label>
+            <input class="name" type="text" id="name" name="name" placeholder="Write Your Name : "><br><br>
+            <label for="surname">Surname:</label>
+            <input class="name" type="text" id="surname" name="surname" placeholder="Write Your Surname : "><br><br>
+            <label for="comment">Comment:</label>
+            <textarea class="comment" id="comment" name="comment"></textarea><br><br>
+            <input class="submit" type="submit" value="Submit">
+        </form>
+    </div>
+    </div>
+    <br><br><br><br><br>        
+
+    <script src="contact.js"></script>
+</body>
+</html>

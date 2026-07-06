@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping</title>
+    <link rel="stylesheet" href="shopingstyle.css">
+</head>
+<body>
+    <div class="topbox">
+        <div class="topmenu">
+            <div class="logo">
+                <a href="home.html">NeXusG</a>
+            </div>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="items.html">Items</a></li>
+                <li><a href="shopping.html">Shopping</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+    <div class="product">
+        <img src="mp.png">
+        <h3>MOUSEPAD</h3>
+        <br>
+        <p>$5.00</p>
+        <br><br>
+        <button onclick="addToBasket(5)">Add To Basket</button>
+    </div>
+    <div class="product">
+        <img src="m.png">
+        <h3>MOUSE</h3>
+        <br>
+        <p>$8.00</p>
+        <br><br>
+        <button onclick="addToBasket(8)">Add To Basket</button>
+    </div>
+    <div class="product">
+        <img src="hp.png">
+        <h3>HEADPHONES</h3>
+        <br>
+        <p>$10.00</p>
+        <br><br>
+        <button onclick="addToBasket(10)">Add To Basket</button>
+    </div>
+    <div class="product">
+        <img src="g.png">
+        <h3>GAMEPAD</h3>
+        <br>
+        <p>$15.00</p>
+        <br><br>
+        <button onclick="addToBasket(15)">Add To Basket</button>
+    </div>
+    <div class="product">
+        <img src="k.png">
+        <h3>KEYBOARD</h3>
+        <br>
+        <p>$20.00</p>
+        <br><br>
+        <button onclick="addToBasket(20)">Add To Basket</button>
+    </div>
+    <div class="basket">
+        <h3>BASKET</h3>
+        <br>
+        <p>Choose your payment method</p>
+        <label><input type="radio" name="payment" value="Visa"> Visa</label>
+        <label><input type="radio" name="payment" value="MasterCard"> MasterCard</label>
+        <br><br>
+        <p>Number of the Card</p>
+        <input type="text" id="cardName" maxlength="15">
+        <br><br>
+        <p>Expire Date</p>
+        
+
+        <label for="expMonth"></label>
+        <select id="expMonth">
+          <option value="1">January</option>
+          <option value="2">February</option>
+          <option value="3">March</option>
+          <option value="4">April</option>
+          <option value="5">May</option>
+          <option value="6">June</option>
+          <option value="7">July</option>
+          <option value="8">August</option>
+          <option value="9">September</option>
+          <option value="10">October</option>
+          <option value="11">November</option>
+          <option value="12">December</option>
+        </select>
+        <label for="expYear"></label>
+        <select id="expYear">
+          <option value="2024">2024</option>
+          <option value="2025">2025</option>
+          <option value="2026">2026</option>
+          <option value="2027">2027</option>
+          <option value="2028">2028</option>
+        </select>
+
+        <br><br>
+        <p>CVV</p>
+        <input type="text" id="cardCVV" maxlength="3">
+        <br><br>
+        <p>Items: <span id="itemCount">0</span></p>
+        <br>
+        <p>Total: $<span id="totalAmount">0.00</span></p>
+        <br>
+        <button onclick="emptyCart()">Empty Cart</button>
+        <button onclick="checkout()">Checkout</button>
+    </div>
+
+    <script src="shopping.js"></script>
+</body>
+</html>

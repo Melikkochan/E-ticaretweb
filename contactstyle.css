@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: url(bg.jpg);
+    background-size: cover;
+}
+
+.topbox .topmenu{
+    width: 100%;
+    height: 80px;
+    background:rgba(252, 173, 3 ,0.8);
+    border-bottom: 3px solid #000000;
+}
+
+.topmenu .logo{
+    display: inline-block;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.topmenu .logo a{
+    text-decoration: none;
+    font-size: 50px;
+    font-family:fantasy;
+    color:#606262;
+}
+
+.topmenu ul{
+    float: right;
+    margin-right: 20px;
+
+}
+
+.topmenu ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 8px;
+    line-height: 80px;
+}
+
+.topmenu ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 6px 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+
+}
+
+.topbox .center{
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+    margin:auto;
+    margin-top: 30px;
+    width: 50%;
+    font-family:monospace;
+    backdrop-filter:blur(50px);
+}
+
+.text{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter:blur(10px);
+}
+
+img{
+    float: right;
+    height: 200px;
+    width: 270px;
+    margin-right: 200px;
+}
+
+.form{
+    border: 5px double white;
+    border-radius: 25px;
+    padding: 25px;
+    width: 40%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    backdrop-filter:blur(20px);
+}
+
+.name{
+    width: 95%;
+    height: 50px;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid gray;
+    border-radius: 40px;
+    font-size: 16px;
+    color: white;
+    padding-left: 15px;
+}
+
+.comment{
+    width: 95%;
+    height: 150px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 10px;
+    resize: none;;
+}
+
+label{
+    margin-top: auto;
+    margin-bottom: auto;
+    color: white;
+    font-size: 25px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    float: left;
+    margin-bottom: 10px;
+}
+
+.submit{
+    background-color: rgba(255,255,255,0.75);
+    width: 60%;
+    height: 45px;
+    border-radius: 40px;
+    border-color: gray;
+    outline: none;
+    cursor: pointer;
+    color: black;
+    font-weight: 800;
+}
+
+.name::placeholder{
+    color: rgba(255,255,255,0.85);
+}
+
